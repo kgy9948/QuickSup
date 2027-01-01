@@ -1,3 +1,7 @@
+> **QuickSup 은 [OneClickSet](https://github.com/kgy9948/OneClickSet) 으로 합쳐졌습니다.** 앱 안에서 업데이트하면 설정과 기록을 가지고 OneClickSet 으로 넘어갑니다. 이 저장소에는 예전 버전과 넘어가는 릴리스만 남아 있습니다.
+>
+> **QuickSup is now part of [OneClickSet](https://github.com/kgy9948/OneClickSet).** Updating from inside the app takes you there with your settings and records. This repository only keeps the old versions and the release that moves you over.
+
 # QuickSup
 
 (옛 이름: QSetNow · Formerly QSetNow)
